@@ -27,7 +27,7 @@ class OddEvenEditText : AppCompatEditText {
         addTextChangedListener(object : TextWatcher {
             override fun afterTextChanged(p0: Editable?) {
                 if(!p0.isNullOrEmpty()){
-                    if(p0.toString().toDouble()%2 == 0.0){
+                    if(p0.toString().toDouble()%10 != 0.0){
                         background.setColorFilter(ContextCompat.getColor(context, R.color.green), PorterDuff.Mode.SRC_IN)
                     }else{
                         background.setColorFilter(ContextCompat.getColor(context, R.color.red), PorterDuff.Mode.SRC_IN)
