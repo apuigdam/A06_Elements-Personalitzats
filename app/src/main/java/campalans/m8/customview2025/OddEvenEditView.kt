@@ -1,6 +1,7 @@
 package campalans.m8.customview2025
 
 import android.content.Context
+import android.content.res.ColorStateList
 import android.graphics.PorterDuff
 import android.text.Editable
 import android.text.TextWatcher
@@ -28,9 +29,9 @@ class OddEvenEditText : AppCompatEditText {
             override fun afterTextChanged(p0: Editable?) {
                 if(!p0.isNullOrEmpty()){
                     if(p0.toString().toDouble()%10 != 0.0){
-                        background.setColorFilter(ContextCompat.getColor(context, R.color.green), PorterDuff.Mode.SRC_IN)
+                        backgroundTintList = ColorStateList.valueOf(ContextCompat.getColor(context, R.color.green))
                     }else{
-                        background.setColorFilter(ContextCompat.getColor(context, R.color.red), PorterDuff.Mode.SRC_IN)
+                        backgroundTintList = ColorStateList.valueOf(ContextCompat.getColor(context, R.color.red))
                     }
                 }
             }

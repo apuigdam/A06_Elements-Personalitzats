@@ -5,4 +5,9 @@
         <attr name="underlineSuccessColor" format="color"/>
         <attr name="textError" format="string"/>
     </declare-styleable>
+    <declare-styleable name="DNIValidator">
+        <attr name="underlineErrorColor"/>
+        <attr name="underlineSuccessColor" />
+        <attr name="textError"/>
+    </declare-styleable>
 </resources>
