@@ -3,11 +3,21 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <TextView
+        android:id="@+id/tvDNI"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Document Nacional d'Identitat"
+        android:textStyle="bold"
+        android:textSize="14sp"/>
+
     <EditText
         android:id="@+id/etDNI"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="12345678Z"/>
+        android:hint="12345678Z"
+        android:layout_below="@+id/tvDNI"
+        android:height="48dp"/>
 
     <TextView
         android:id="@+id/tvErrorDNI"
