@@ -2,20 +2,14 @@ package campalans.m8.customview2025
 
 import android.content.Context
 import android.content.res.ColorStateList
-import android.graphics.PorterDuff
 import android.text.Editable
 import android.text.TextWatcher
 import android.util.AttributeSet
-import android.widget.EditText
 import android.text.InputType
 import androidx.appcompat.widget.AppCompatEditText
 import androidx.core.content.ContextCompat
 
-
-/**
- * Created by aristidesguimeraorozco on 20/10/2018.
- */
-class OddEvenEditText : AppCompatEditText {
+class NumAcabat0  : AppCompatEditText {
 
     constructor(context: Context) : super(context)
 
